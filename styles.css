@@ -685,8 +685,8 @@
     margin-bottom: 25px;
     padding: 15px 20px;
     background: #eff6ff;
-    border-left: 5px solid #2563eb;
-    border-right: 5px solid #2563eb;
+    border-left: 8px solid #2563eb;
+    border-right: 8px solid #2563eb;
     border-radius: 8px;
     text-align: center;
 }
@@ -695,7 +695,7 @@
     margin-bottom: 25px;
     padding: 15px 20px;
     background: #eff6ff;
-    border-left: 5px solid #2563eb;
+    border-left: 2px solid #2563eb;
     border-radius: 8px;
 }
 
