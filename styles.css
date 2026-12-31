@@ -681,6 +681,16 @@
     margin: 0 auto 55px;
 }
 
+.event-gallery-heading-01 {
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    border-right: 5px solid #2563eb;
+    border-radius: 8px;
+    text-align: center;
+}
+
 .event-gallery-heading {
     margin-bottom: 25px;
     padding: 15px 20px;
